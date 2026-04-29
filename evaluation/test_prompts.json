@@ -1,0 +1,26 @@
+{
+  "normal_product_prompts": [
+    "Build a todo app with user authentication",
+    "Create a simple blog platform for developers",
+    "Design an e-commerce store for handmade jewelry",
+    "Develop a task management tool for remote teams",
+    "Build a recipe sharing app with categories and search",
+    "Create a fitness tracking app for gym workouts",
+    "Design a real estate listing portal with filters",
+    "Develop a student grade portal for teachers",
+    "Build a weather forecast app using an external API",
+    "Create a simple chat application for small groups"
+  ],
+  "edge_case_prompts": [
+    "Build something cool",
+    "Make an app that does everything for me",
+    "Create a system where users can login but there are no users",
+    "Design a complex enterprise ERP system but keep it simple",
+    "Develop an app for Mars colonization logistics",
+    "Build a time machine control interface",
+    "Create a platform for trading virtual air",
+    "Design a social network for ghosts",
+    "Develop an AI that builds another AI App Compiler",
+    "Build an app with 1000 different user roles but only one page"
+  ]
+}

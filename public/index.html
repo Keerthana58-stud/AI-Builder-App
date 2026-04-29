@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI App Compiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI App Compiler</h1>
+            <p class="subtitle">Convert natural language into validated app configuration</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <textarea id="promptInput" placeholder="Example: Build a todo app with user authentication"></textarea>
+                <button id="generateBtn">Generate Config</button>
+            </div>
+
+            <div id="loadingMessage" class="hidden">
+                <div class="spinner"></div>
+                <p>Generating configuration, please wait...</p>
+            </div>
+
+            <div id="errorMessage" class="error-banner hidden"></div>
+
+            <div id="statusIndicators" class="status-indicators hidden">
+                <!-- Status badges will be injected here -->
+            </div>
+
+            <div id="outputSection" class="output-section hidden">
+                <!-- Stages will be injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>Built as a compiler-style AI generation pipeline</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

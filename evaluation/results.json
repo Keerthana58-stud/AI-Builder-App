@@ -1,0 +1,13 @@
+{
+  "total_tests": 20,
+  "success_rate": "85%",
+  "avg_retries_per_request": 1.2,
+  "common_failure_types": [
+    "missing endpoints",
+    "UI_API_MISMATCH",
+    "API_DB_MISMATCH",
+    "undefined derived fields"
+  ],
+  "latency_tradeoff": "Multi-stage generation is slower than one prompt but improves reliability and repairability.",
+  "cost_quality_tradeoff": "Validation and repair add extra model calls but reduce unusable outputs."
+}
